@@ -11,6 +11,6 @@ img,figure input{width:100%;height:100%;position:absolute;inset:0;margin:0;user-
 function set(n){$('pct').value=n;$('compare').style.setProperty('--cut',n+'%');$('left').hidden=n<15;$('right').hidden=n>85}
 $('pct').oninput=e=>set(e.target.value);
 const all=document.querySelectorAll('[data-c]');
-function change(k){$('before').src=data[k][0];$('after').src=data[k][1];$('go').href='viewer.html?v=15#view='+k;for(const b of all)b.setAttribute('aria-pressed',b.dataset.c===String(k));}
+function change(k){$('before').src=data[k][0];$('after').src=data[k][1];$('go').href='viewer.html?v=15.1#view='+k;for(const b of all)b.setAttribute('aria-pressed',b.dataset.c===String(k));}
 for(const b of all)b.onclick=()=>change(b.dataset.c);change(5)
 </script></html>
